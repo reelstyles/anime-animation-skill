@@ -4,7 +4,9 @@ Make an anime style animated video with code. You give Claude Code, Codex or Cur
 
 [<img src="previews/cel-anime-80s.gif" alt="Anime animation skill (80s cel style)" width="640">](https://reelstyles.com/style/cel-anime-80s?utm_source=anime-animation-skill)
 
-The clip above was made with this kit. It is free, MIT licensed and needs no API key or video model. You can use it in paid work.
+The clip above was made with this kit. [Watch the full example film with sound](https://reelstyles.com/style/cel-anime-80s?utm_source=anime-animation-skill).
+
+This kit is free, MIT licensed and needs no API key or video model. You can use it in paid work.
 
 ## Install
 
