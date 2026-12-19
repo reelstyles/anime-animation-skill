@@ -1,0 +1,14 @@
+{
+  "name": "anime-animation-skill",
+  "description": "Free anime animation skill for Claude Code, Codex and Cursor. Makes 80s cel-style anime videos in code, with neon, rain and a videotape look, rendered as MP4 on your computer.",
+  "owner": {
+    "name": "ReelStyles"
+  },
+  "plugins": [
+    {
+      "name": "anime-animation-skill",
+      "source": "./",
+      "description": "Free anime animation skill for Claude Code, Codex and Cursor. Makes 80s cel-style anime videos in code, with neon, rain and a videotape look, rendered as MP4 on your computer."
+    }
+  ]
+}
